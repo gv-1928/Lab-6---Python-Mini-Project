@@ -1,9 +1,3 @@
-from pathlib import Path
-
-readme = r'''# Solar Energy Calculator
-
-A lightweight Python command-line application that estimates daily and monthly solar energy generation, saves calculation results during the current session, and compares multiple estimates.
-
 ## Overview
 
 The Solar Energy Calculator uses a solar panel's rated capacity and the average daily sunlight hours to estimate its energy output. It applies a fixed system-efficiency factor and presents the results in kilowatt-hours (kWh).
